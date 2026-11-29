@@ -11,7 +11,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "b08e58ba0a78e1bf3d71f54591dde304343f32283570f733f40645934f9d318c"
+hash = "068c6bfc76c04d805c786a6e94ee18922cd66a5cb3509347c3870090ec1fb831"
 metafile = true
 
 [[files]]
@@ -41,7 +41,7 @@ metafile = true
 
 [[files]]
 file = "mods/easyauth.pw.toml"
-hash = "982cf7e7db97dde32bd5968417aba70c48278326f8b2b6c295e6cab10e91a28c"
+hash = "719950a7e5c5917a57f38abea8449ab0b93f1686ff19660bad0137dd84a28a1c"
 metafile = true
 
 [[files]]
