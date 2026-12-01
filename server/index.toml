@@ -1,8 +1,24 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/Geyser-Fabric/config.yml"
+hash = "d5aca4516423ad3a193a9f873dd56058dad234871f339458dd418ecd04914918"
+
+[[files]]
 file = "config/antixray.toml"
-hash = "ba61d0025d5b3b4fa88c7401f19262828eea98ff5bdfff8f3500c3f45aa18473"
+hash = "701ac0183c2d68e0bbc3e1bb86475bd7b181d32ecf6e42881850f7145e46a4d0"
+
+[[files]]
+file = "config/c2me.toml"
+hash = "f71f44fc04e66fb3f64737b6f61d545749b241fe67bdc94976531bdbf2199dcf"
+
+[[files]]
+file = "config/floodgate/config.yml"
+hash = "5c44ee8c8931cf15aed02ccb15922eb86b85af0d009374630cf4843d14f26629"
+
+[[files]]
+file = "config/servercore/optimizations.yml"
+hash = "8eb7fc7596fb8742b78248f368a4d37fe7223f5b34cd383fdf9a47506783f9d3"
 
 [[files]]
 file = "mods/anti-xray.pw.toml"
@@ -37,11 +53,6 @@ metafile = true
 [[files]]
 file = "mods/dungeons-and-taverns.pw.toml"
 hash = "7897b302a81d821dfd3c2c431d97b2020f631d228effcd000374c73fae8f7c2d"
-metafile = true
-
-[[files]]
-file = "mods/easyauth.pw.toml"
-hash = "719950a7e5c5917a57f38abea8449ab0b93f1686ff19660bad0137dd84a28a1c"
 metafile = true
 
 [[files]]
@@ -127,6 +138,11 @@ metafile = true
 [[files]]
 file = "mods/vanilla-refresh.pw.toml"
 hash = "2dd0f9f72ae17a41175e0a44f642a693a9abde4f985ff022a06eee7606a666a6"
+metafile = true
+
+[[files]]
+file = "mods/viafabric.pw.toml"
+hash = "dfc8cb343244c48e7be768ae2e3f956e3cdee7f476f7108e7a43d7abff86c4f6"
 metafile = true
 
 [[files]]

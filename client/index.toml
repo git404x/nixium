@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "f6b8f24e005da59a5cf54111f179b23ecc3cd732cdfa01668000741f855b5d94"
+hash = "8758712d4b7a0a39d1659f504868a96d991c8f5a615055e0e1a0a6e4502fe254"
 metafile = true
 
 [[files]]
@@ -87,7 +87,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "5589b35ab770daa5deb3d5ee1b1279c2eafe2334ad17e140b51e68f121123047"
+hash = "2a0db5dbf177ee1c45b3b7e9a2041770f6abdf96c3c9b40397f235830174788d"
 metafile = true
 
 [[files]]

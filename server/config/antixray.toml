@@ -10,7 +10,7 @@ lavaObscures = true
 hiddenBlocks = [
     "#c:ores",
     "minecraft:chest",
-    "minecraft:spawner"
+    "minecraft:spawner",
     "minecraft:diamond_ore",
     "minecraft:deepslate_diamond_ore",
     "minecraft:gold_ore",
@@ -27,7 +27,7 @@ hiddenBlocks = [
     "minecraft:deepslate_emerald_ore",
     "minecraft:copper_ore",
     "minecraft:raw_copper_block",
-    "minecraft:deepslate_copper_ore"
+    "minecraft:deepslate_copper_ore",
     "!#antixray:hidden_only_ores" 
 ]
 replacementBlocks = [

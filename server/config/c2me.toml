@@ -23,7 +23,7 @@ defaultGlobalExecutorParallelismExpression = "default"
 #
 threadPoolPriority = "default"
 # (Default: 1) Configures the parallelism of global executor
-globalExecutorParallelism = 2
+globalExecutorParallelism = "default"
 
 [fixes]
 	# (Default: true)
