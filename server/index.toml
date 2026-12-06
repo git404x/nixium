@@ -57,7 +57,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "46c13077e518b312d993a6853c3cd046b724cfc48664481ec0b651ed308aa292"
+hash = "c82848bc9bfe83e013fafa980a7e8c187c2c9547327500ed7d7e1daa0691f8fe"
 metafile = true
 
 [[files]]
@@ -102,7 +102,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "cb4b411882267dfba9ab18f33d3fa69f3f4a545e996411000a3ed6315f3b8452"
+hash = "90f523ea100fd1eebaebc2a63af609fee009d8382a86f9964c83ff3e2144bdc7"
 metafile = true
 
 [[files]]
@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mods/viafabric.pw.toml"
-hash = "dfc8cb343244c48e7be768ae2e3f956e3cdee7f476f7108e7a43d7abff86c4f6"
+hash = "23bcfb9d20bd6b6ec4e3fdd9960170ea9fb1f24827be1c38708803cb5ff3292c"
 metafile = true
 
 [[files]]

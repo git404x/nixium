@@ -42,12 +42,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "46c13077e518b312d993a6853c3cd046b724cfc48664481ec0b651ed308aa292"
+hash = "c82848bc9bfe83e013fafa980a7e8c187c2c9547327500ed7d7e1daa0691f8fe"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -82,7 +82,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "cb4b411882267dfba9ab18f33d3fa69f3f4a545e996411000a3ed6315f3b8452"
+hash = "90f523ea100fd1eebaebc2a63af609fee009d8382a86f9964c83ff3e2144bdc7"
 metafile = true
 
 [[files]]
@@ -177,7 +177,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations-extensions.pw.toml"
-hash = "83a9010fd46fb9560b37cf343bbdcc88c902064b381884b0bb87cf1e28c80d5c"
+hash = "2b8b43669c6d339c8835f6e4e790eaa5342c35f765399f3bcca5ffbaa9b14cdc"
 metafile = true
 
 [[files]]
