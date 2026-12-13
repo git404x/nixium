@@ -1,13 +1,13 @@
 name = "Chest Locker"
-filename = "chest-locker-v3.2.5.jar"
+filename = "chest-locker-3.2.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OEYAd6W9/versions/eKlRjbdS/chest-locker-v3.2.5.jar"
+url = "https://cdn.modrinth.com/data/OEYAd6W9/versions/lhaflHlR/chest-locker-3.2.6.jar"
 hash-format = "sha512"
-hash = "59203952c7ca5df1de747e6b053b7df315ab76e45e2acf8d8ca04ebaddfce4872c1c34dc8a2bb1780be4eb19c92323bac18e171b6fd4a00d77e4e4f8da970002"
+hash = "b653bacf740a87e85e4419a829fd81e0a0ab3f3c5c0cea66cbd8f00aca16d754053857b7e4369eb38eec0f06231bd8cb023d5707cf7bbd9497659a4727955f62"
 
 [update]
 [update.modrinth]
 mod-id = "OEYAd6W9"
-version = "eKlRjbdS"
+version = "lhaflHlR"

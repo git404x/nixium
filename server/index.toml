@@ -32,17 +32,17 @@ metafile = true
 
 [[files]]
 file = "mods/chest-locker.pw.toml"
-hash = "914299b49a5d319dbc2330f979f959517634f66188284ad1e18a1952f1b4ae24"
+hash = "4b94453960b377f0ad6c1a252d5c11eddddeee21896c3d8624b26306d075c267"
 metafile = true
 
 [[files]]
 file = "mods/chunky.pw.toml"
-hash = "b6e76b7a0d0355c542e5a6fca02e4ef452f6d9c0610da3b02f8554177e3bec31"
+hash = "ee128c3feb71d5b44cee3d5ad6b833cb8a537d17320ad5b734cb8bfd1a503552"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "1b8f4603e81c48badce4a9321dea87bdeb9d3b5a2f0be566139d087afad73a47"
+hash = "a197a2dc8c59a17f6ab1442c797d67bfe4e5e7ff63279f9ad89eac1c2be283b7"
 metafile = true
 
 [[files]]
@@ -57,7 +57,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "c82848bc9bfe83e013fafa980a7e8c187c2c9547327500ed7d7e1daa0691f8fe"
+hash = "51cde927440dec33cf1606b1bf6280b528b6e3232d3a2d85496015cf6d44b076"
 metafile = true
 
 [[files]]
@@ -117,7 +117,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "bbaa85c3c6df3ae26e1416a92f3ecf9ff18850f479611299b67a828048edf466"
+hash = "558dee570191edd38cca0261f7945deda4944368a1b7c4e869027f15fde299d3"
 metafile = true
 
 [[files]]
@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mods/viafabric.pw.toml"
-hash = "23bcfb9d20bd6b6ec4e3fdd9960170ea9fb1f24827be1c38708803cb5ff3292c"
+hash = "9eb23663970cef1d682c62555cb4ebab8f401b14ecbeefa2c605f0099101584e"
 metafile = true
 
 [[files]]
