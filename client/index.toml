@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "ea4a1a3cfd006ea73eed2c0cb1d6a161e94335dbceabff8d86dbe0d80fa51cf7"
+hash = "7d10982401d04cc866c1854e91795b8cffffc9faf2d8bfe1ab66d1cb67fdb814"
 metafile = true
 
 [[files]]
@@ -57,7 +57,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "59d8a7808f69deae5bc1c17ed2db6c28cb231398681f6f7902ae7e92da229e1a"
+hash = "b06c0c7bbbb448632da443f5e3ff58d858e9056ae609e3796f887991d86a7f56"
 metafile = true
 
 [[files]]
@@ -177,7 +177,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations-extensions.pw.toml"
-hash = "2b8b43669c6d339c8835f6e4e790eaa5342c35f765399f3bcca5ffbaa9b14cdc"
+hash = "fb66f4681b582cae7acd69318ff6ee450f3ebe91c09064739cd7df2f680f0979"
 metafile = true
 
 [[files]]

@@ -1,20 +1,12 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/Geyser-Fabric/config.yml"
-hash = "d5aca4516423ad3a193a9f873dd56058dad234871f339458dd418ecd04914918"
-
-[[files]]
 file = "config/antixray.toml"
 hash = "701ac0183c2d68e0bbc3e1bb86475bd7b181d32ecf6e42881850f7145e46a4d0"
 
 [[files]]
 file = "config/c2me.toml"
 hash = "f71f44fc04e66fb3f64737b6f61d545749b241fe67bdc94976531bdbf2199dcf"
-
-[[files]]
-file = "config/floodgate/config.yml"
-hash = "5c44ee8c8931cf15aed02ccb15922eb86b85af0d009374630cf4843d14f26629"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
@@ -66,18 +58,8 @@ hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
 metafile = true
 
 [[files]]
-file = "mods/floodgate.pw.toml"
-hash = "02778469a6a4cbb1f21ccbeeed79589b1ee96c23ffecf624e17c920413158dd9"
-metafile = true
-
-[[files]]
 file = "mods/geophilic.pw.toml"
 hash = "a25c9bea00a19293f8b2c5958dea71e60fbe6db7800693862c3e8f624750f4b6"
-metafile = true
-
-[[files]]
-file = "mods/geyser.pw.toml"
-hash = "e1e3f6944fdce43831d5dcf4b7829fec776adddfb8b824ff59de965f7db93e73"
 metafile = true
 
 [[files]]
