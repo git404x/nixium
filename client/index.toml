@@ -127,7 +127,7 @@ metafile = true
 
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
-hash = "96c75aa9280fb3704a4c729b1b1a03d0660af2848455db627e3bdf84170f3f25"
+hash = "09dd83762fe6a037eb3d3eca62742eb60ac97a6e4c8b0ba47e078bc68718ca93"
 metafile = true
 
 [[files]]
