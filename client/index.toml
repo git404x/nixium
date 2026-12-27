@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "b4e776b9f07dcc0efbe6768bc303fa79d47e99fb93bd4b342b2e3243efb48c16"
+hash = "293cec16b3b8d66efde0ada1cf7f6e98643fc5678e3ab658c826afbfbe1df24d"
 metafile = true
 
 [[files]]
@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "7d10982401d04cc866c1854e91795b8cffffc9faf2d8bfe1ab66d1cb67fdb814"
+hash = "245d428ec424dc8bcdc3fc90181f4b1035609dff2a2ea38b55ac9ccd39ac44c2"
 metafile = true
 
 [[files]]
@@ -82,7 +82,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "90f523ea100fd1eebaebc2a63af609fee009d8382a86f9964c83ff3e2144bdc7"
+hash = "7a6c891f3eeb237e92d038fa8089e1d97c09765bc385bab5e0fa20e3938b89d4"
 metafile = true
 
 [[files]]
@@ -182,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "817c682d213e4d8ef43a4b1c674c17970b2368dee45b793f53e009f4f4a95384"
+hash = "cfc5f77310fc0eec1536c849cff56c796beb3a76e776c115c0c171a41bee4d1e"
 metafile = true
 
 [[files]]

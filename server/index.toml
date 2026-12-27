@@ -19,7 +19,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "068c6bfc76c04d805c786a6e94ee18922cd66a5cb3509347c3870090ec1fb831"
+hash = "79c6e146e7e0905936c6da811798fa3a504ace6998030ee6b5aaccab8940dc2f"
 metafile = true
 
 [[files]]
@@ -84,7 +84,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "90f523ea100fd1eebaebc2a63af609fee009d8382a86f9964c83ff3e2144bdc7"
+hash = "7a6c891f3eeb237e92d038fa8089e1d97c09765bc385bab5e0fa20e3938b89d4"
 metafile = true
 
 [[files]]
